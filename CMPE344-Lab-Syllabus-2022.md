@@ -5,7 +5,7 @@ This year for CMPE344 we will organize two lab sessions on Fridays:
 - **Session #1: FF34 (Friday 11:00 - 12:50)**
 - **Session #2: FF67 (Friday 14:00 - 15:50)**
 
-We fully return to classes after the two-year pandemic break, and all sessions will be held in person at our hardware laboratory, BM 11.
+We fully return to classes after the two-year pandemic break, and all sessions will be held in person at our hardware laboratory.
 
 
 ## Lab Groups and Registration
