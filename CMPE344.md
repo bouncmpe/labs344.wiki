@@ -16,3 +16,17 @@
 3. Understand the design principles and issues related to hierarchical memory systems
 4. Understand the design criteria for computers like performance, power efficiency, cost, and security
 5. Get familiar with the history of computer design and recent developments in the field
+
+## Course Outline
+1. Computers: Technology trends, design ideas, performance benchmarking.
+2. Instruction set architecture; overview of RISC-V instruction set; alternative ISAs
+3. Arithmetic for Computers: ALU Design, Floating Point operations
+4. The Processor: Datapath, Control, Pipelining, Hazards, Exceptions, Parallelism
+5. Memory: Technology, Cache Hierarchies, Cache Coherency, Memory Hierarchy, Virtual Memory
+6. Parallelism: Vector Operations, Multi-threading, Multiprocessors, GPUs, Grid Computing
+
+## Laboratory Work
+There will be laboratory experiments paralleling course topics. Attendance of the lab sessions is mandatory. Students must complete at least 70% of the experiments and get at least 60% from lab reports to pass the course. There will be a make-up week for students with valid excuses for missing a lab.
+
+## Grading
+There will be two midterm exams (20% each) and one final exam (40%). Laboratory work will constitute 20% of the course grade.
