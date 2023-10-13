@@ -9,7 +9,7 @@ This year for CMPE344 we will organize two lab sessions on Fridays:
 
 For lab sessions, you will work in pairs. You and your lab partner will be assigned to a session for the rest of the semester. Your lab assistants will announce the details of the registration process.
 
-This year you need to complete your lab registration **before October 7, 2022.**
+This year you need to complete your lab registration **before October 11, 2023.**
 
 ## Before Each Session 
 
